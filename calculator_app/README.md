@@ -1,7 +1,4 @@
-# calculator_app
-
-## SimpleCalculator
-
+# Simple Calculator
 
 ## Aviso: alguns áudios podem ser altos — use fones com cuidado.
 
@@ -17,35 +14,11 @@ Uma pequena atividade de Flutter dada esta semana que eu, infelizmente, levei mu
 1. [Se vira](https://docs.flutter.dev/get-started)
 
 
+## Considerações finais:
 Peço perdão pelo nível de obsessão e por colocar essas gloriosas **67**6 linhas de código nesse planeta.  
 
 
 Aproveite.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Espere atualizações futuras.
-![Mustard](/src/img/mustard.png "Mustard")
