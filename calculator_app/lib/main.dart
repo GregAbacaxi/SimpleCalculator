@@ -100,7 +100,6 @@ class _CalculatorPageState extends State<CalculatorPage> {
   late final Source _explosionSource;
   late final Source _sixtySevenSource;
 
-  // Novos campos para mustard
   late final Source _mustardSource;
   bool _showMustardImage = false;
   Timer? _dotHoldTimer;
@@ -201,7 +200,6 @@ class _CalculatorPageState extends State<CalculatorPage> {
     }
   }
 
-  // Nova função para tocar mustard e controlar exibição da imagem aos 5s do áudio
   Future<void> _playMustardAndShowAt5s() async {
     if (_isMustardPlaying) return;
     _isMustardPlaying = true;
